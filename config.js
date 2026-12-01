@@ -538,7 +538,7 @@ var config = {
             list: [
                 'Pickups in public places, like parks and sports fields, are especially hard, Mr. J said. There is no front door to wait at, several parking lots sit inside the park, and the address on the booking does not tell the driver which one the rider is standing in, so the two sides stay on the phone to close the gap.',
                 'Leaving Queens, it happened. He had to call the driver several times before they found each other in the parking lot.',
-                'He had asked for a 1 p.m. drop-off. The pickup came about an hour and a half early, for a trip the agency logs as 30 to 40 minutes. My recording timestamps put the actual pickup at 11:29 and the arrival at 12:40, 71 minutes door to door.',
+                'He had asked for a 1 p.m. drop-off. The pickup came about an hour and a half early, for a trip of 30 to 40 minutes. My recording timestamps put the actual pickup at 11:29 and the arrival at 12:40, 71 minutes door to door.',
                 'For most of the ride he did not know the route. “I don’t know where we’re going,” he said. “That’s the frustrating part.”',
                 'The route was shared. Instead of heading straight downtown, the van crossed Central Park to drop another rider near the 96th Street station on the Upper West Side, then crossed the park again. He was already aboard; where the others were going decided where he went first. He read the long way as the contract at work: a drop-off within 30 minutes of 1 p.m. counts as on time.'
             ],
@@ -878,7 +878,7 @@ var config = {
             image1: 'assets/ride-bridge.jpg',
             alt1: 'The Brooklyn Bridge tower and downtown buildings seen through a van windshield, with a maintenance sticker at the top left.',
             caption1: 'The bridge ahead, through the windshield, at 9:46.',
-            description1: 'About 35 minutes passed between boarding and the bridge, about five kilometers away in a straight line. <em>If the route is not known in advance, what does a rider do with the view?</em> This was the one ride of the three with no detour, and it still ran 72 minutes door to door, almost exactly the 71 minutes ride 1 took with its Upper West Side stop. A rider with no shared route and a rider with one arrived at close to the same clock. Google Maps puts this same Crown Heights-to-Mount-Sinai trip at 40 minutes to an hour by car; the ride matched the far end of that range, with no stop along the way to explain it.',
+            description1: 'About 35 minutes passed between boarding and the bridge, about five kilometers away in a straight line. <em>If the route is not known in advance, what does a rider do with the view?</em> This was the one ride of the three with no detour, and it still ran 72 minutes door to door, almost exactly the 71 minutes ride 1 took with its Upper West Side stop. A rider with no shared route and a rider with one arrived at close to the same clock. Google Maps puts this same Crown Heights-to-Mount-Sinai trip at 40 minutes to an hour by car; the ride ran twelve minutes past the long end of that range, with no stop along the way to explain it.',
             description2: 'A shared van is also a shared room. Ms. P is immunocompromised, and masks are no longer required on these vehicles: \u201cthat technically makes this inaccessible,\u201d she said, in a small space with several passengers and little ventilation. She carries spare masks on her chair to offer to whoever rides with her, and she was precise about what offering costs: \u201cit\u2019s a level of uncomfortable labor that some days I\u2019m just not up to the ask.\u201d The requirement went away and the asking became hers. The same closeness cuts the other way too. When another wheelchair user rides across from her, the two of them usually have a moment \u2014 \u201cwe\u2019re in it together, sister.\u201d',
             note: 'Stops are shown at neighborhood level. The line between them is approximate.',
             say: 'Map draws ride 3, from Crown Heights across the Brooklyn Bridge and up the FDR Drive to Fifth Avenue.',
@@ -902,7 +902,7 @@ var config = {
                 'If she books by arrival time instead, a doctor’s appointment at 11 can bring a pickup before 8, “getting up much earlier than my body should.”',
                 'A cancellation within two hours of the window, or a no-show, is a mark against her. Too many, and the service can be taken away.',
                 'Her metaphor turns out to be literal in one place. Access-A-Ride runs an on-demand pilot that lets a rider call a car the same day, but riders are invited into it rather than applying, and the last published phase covered about 1,600 people out of roughly 195,000 registrants. Everyone else books by five.',
-                'Even a trip that books cleanly is its own lottery once the vehicle shows up. Trips are run by a mix of contracted companies, and both riders described how much the ride itself depends on which one arrives: a driver’s patience, whether they know how to secure a chair, how clean the van is. The same booking can come out two different ways on two different days, and which one is not something a rider can plan around.'
+                'Even a trip that books cleanly is its own lottery once the vehicle shows up. Trips are delivered by private companies under contract, and what a ride is like varies, case by case, with whichever company and driver arrive: how the driver treats the rider, and whether he knows how to secure a chair. The same booking can come out two different ways on two different days, and which one is not something a rider can plan around.'
             ],
             quote: {
                 text: '“There’s not a lot of respect for our time.”',
@@ -1099,7 +1099,7 @@ var config = {
             kicker: 'Partial answers',
             title: 'What I can say so far',
             tags: ['Three rides', 'Two riders', 'One semester'],
-            description: 'Three rides with two riders and one interview with a social worker cannot settle these questions. They do give each one a first answer, grounded in something I saw.',
+            description: 'Three rides with two riders and three interviews cannot settle these questions. They do give each one a first answer, grounded in something I saw.',
             pairsHead: ['The question', 'What this fieldwork shows'],
             pairs: [
                 { rule: 'How riders build knowledge', detail: 'about a system they cannot see', labor: 'By riding it repeatedly and testing it. Mr. J books by appointment time because “you’re more likely to be on time,” and pads every trip. Ms. P weighs rebooking as an “algorithm lottery.” The knowledge is named and passed on: tricks, UPS package, which 10%.' },
