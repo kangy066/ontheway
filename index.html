@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <title>On the Way: Everyday Mobility with Paratransit Users in NYC</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="A scrolling map companion to a final presentation for Ethnographic Field Methods (GSOC 5006), The New School." />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Stack+Sans+Headline:wght@300;400;700&family=Stack+Sans+Notch:wght@500;600&display=swap" rel="stylesheet">
+    <link href="https://api.mapbox.com/mapbox-gl-js/v3.25.0/mapbox-gl.css" rel="stylesheet" />
+    <link href="style.css" rel="stylesheet" />
+</head>
+<body>
+
+<a class="skip" href="#story">Skip to the text</a>
+
+<div id="map" role="region" aria-label="Map of New York City. The text beside it describes each view."></div>
+<div id="mapInset" aria-hidden="true"></div>
+<div id="map-message" role="status"><p></p></div>
+<div class="sr-only" id="live" aria-live="polite"></div>
+
+<div class="topbar">
+    <button type="button" id="toggle-text" aria-pressed="false">Hide text</button>
+</div>
+
+<main id="story" tabindex="-1"></main>
+
+<noscript>
+    <p class="noscript">This page uses a map that needs JavaScript. Please turn it on to read the story.</p>
+</noscript>
+
+<script src="https://api.mapbox.com/mapbox-gl-js/v3.25.0/mapbox-gl.js"></script>
+<script src="./config.js"></script>
+<script src="./script.js"></script>
+
+</body>
+</html>
